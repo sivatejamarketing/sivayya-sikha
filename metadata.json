@@ -1,0 +1,6 @@
+{
+  "name": "ALA – The Art of Sculpture",
+  "description": "ALA is a classical luxury sculpture studio crafting timeless masterpieces in marble, bronze, and stone. Explore curated collections, interactive 3D sculptures, studio films, and bespoke commissions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --color-charcoal: #171717;
+  --color-charcoal-elevated: #201E1C;
+  --color-gold: #B69A70;
+  --color-gold-light: #CBB38C;
+  --color-ivory: #F2EEE5;
+  --color-bronze: #654B3B;
+  --color-pure-white: #FFFFFF;
+
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #171717;
+    color: #F2EEE5;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+
+  /* Accessible focus ring in antique gold */
+  :focus-visible {
+    outline: 2px solid #B69A70;
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Custom subtle scrollbars for dark luxury aesthetic */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #171717;
+}
+::-webkit-scrollbar-thumb {
+  background: #3A342E;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B69A70;
+}
